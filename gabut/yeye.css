@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.navigasi {
+    background-color: #1f2937;
+    border-bottom: 1px solid #374151;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+.navigasi-link {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0.75rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+
+}
+.navigasi a {
+    color: #9ca3af;
+    text-decoration: none;
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-left: 1rem;
+    transition: color 0.2s;
+
+}
+.navigasi a:hover {
+    color:  red;
+    tranform: scale(1.3);
+    transition: transform 0.3s ease;
+}
+h1 {
+    text-align: center;
+    background-color: #1f2937;
+    color: white;
+}
+h1 span {
+    color: yellow;
+}
+.home {
+    height: 70vh;
+    display: flex;
+    background-color: #111827;
+    text-align: center;
+    justify-content: center;
+}   
+.text {
+    text-align: center;
+    margin-top: 20px;
+    color: white;
+}
+.text span {
+    color: yellow;
+}
+.text p {
+    font-size: 1.25rem;
+    margin-top: 1rem;
+}
+.topup {
+    height: 100vh;
+    display: flex;
+    background-color: #111827;
+    border: 1px solid #374151;
+}
+.topup img[alt="Soeq Store"] {
+    width: 30%;
+    border-radius: 10%;
+    margin-top: 20px;
+}
+.topup img[alt="Diamond"] {
+    width: 10%;
+    margin-top: 20px;
+}
+.text2 {
+    text-align: center;
+    margin-top: 20px;
+    color: white;
+}
+.text2 img:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+
+}
+.topup p {
+    font-size: 1.25rem;
+    margin-top: 1rem;
+    background-color: gray;
+    margin: 30px;
+    width: 20%;
+    height: 50px;
+    border-radius: 15px;
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.topup p:hover {
+    background-color: #f9a825;
+    color: white;
+    transform: translateY(-10px);
+    transition: 0.3s;
+    cursor: pointer;
+}
+.topup input[type="text"] {
+    width: 20%;
+    height: 50px;
+    border-radius: 15px;
+    padding: 10px;
+    margin-top: 30px;
+    text-align: left;
+}
+.topup input[type="submit"] {
+    width: 20%;
+    height: 50px;
+    border-radius: 15px;
+    padding: 10px;
+    margin-top: 30px;
+    background-color: #fbc02d;
+    color: #333;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+}
